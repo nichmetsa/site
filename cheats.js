@@ -10,7 +10,7 @@
      c.toast("text")                 show a message at the top
      c.wins()                        all the windows (array of elements)
      c.animate("fx-spin", 1200)      add a CSS class to every window for 1200ms
-                                     (write the @keyframes in style.css)
+                                     (wrfite the @keyframes in style.css)
      c.setPos(win, x, y)             move a window (px, relative to where it sits)
      c.theme("vapor") / c.theme("fall")   switch colour theme
      c.reset()                       put everything back (also the "tidy up" button)
