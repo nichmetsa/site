@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chegamais</title>
+  <meta name="description" content="Uma coleção pessoal das coisas que eu gosto: hobbies, comida, lugares, projetos e links.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>*</text></svg>">
+</head>
+<body>
+  <main id="app"></main>
+  <footer id="about"></footer>
+
+  <div id="player"></div>
+
+  <div class="taskbar" role="navigation" aria-label="Principal">
+    <a class="btn" href="#about">sobre mim</a>
+    <div class="task-title" id="task-title"></div>
+    <div class="tray">
+      <button class="btn" id="tidy" title="Põe as janelas de volta no lugar">arrumar</button>
+      <span class="clock" id="clock"></span>
+    </div>
+  </div>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+  <script src="cheats.js"></script>
+  <script src="player.js"></script>
+  <script src="show-data.js"></script>
+  <script src="show.js"></script>
+</body>
+</html>
